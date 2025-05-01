@@ -1,16 +1,44 @@
-## Hi there 👋
+<!-- ~$ cat README.md -->
 
-<!--
-**gdwmw/gdwmw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```text
+gede@dewo:~ $ whoami
+Gede Dewo Wahyu M.W
 
-Here are some ideas to get you started:
+gede@dewo:~ $ cat philosophy.txt
+I approach software development with a Software Craftsman mindset.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+To me, software craftsmanship is more than just writing code.
+It's about taking pride in my work, paying attention to detail,
+embracing best practices, and continuously improving my skills.
+```
+
+```text
+gede@dewo:~ $ cat motto.txt
+
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│   don't just make it work.                                   │
+│   make it right. make it clean. make it maintainable.        │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
+```
+
+```text
+gede@dewo:~ $ tail -f growth.log
+[ ok ] craftsmanship is not a destination.
+[ ok ] it's a continuous commitment to getting better.
+[ .. ] listening for new lessons... ▌
+```
+
+```text
+gede@dewo:~ $ cat quotes/*.txt
+
+"Be confident about what you know, honest about what you don't
+ know, and willing to learn what you haven't mastered."
+
+"Learn by doing. Understand by questioning.
+ Improve by reflecting. Grow by never stopping."
+
+gede@dewo:~ $ exit
+logout
+```
